@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GOLD - Strategy</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #0a0a0a;
+      color: #e0e0e0;
+      font-family: 'Times New Roman', Times, serif;
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .header {
+      border-bottom: 2px solid #D4AF37;
+      padding-bottom: 20px;
+      margin-bottom: 40px;
+    }
+
+    h1 {
+      color: #D4AF37;
+      font-size: 42px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      letter-spacing: 0.1em;
+    }
+
+    .tagline {
+      color: #888;
+      font-size: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+    }
+
+    h2 {
+      color: #D4AF37;
+      font-size: 24px;
+      font-weight: 700;
+      margin: 40px 0 20px 0;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      border-left: 4px solid #D4AF37;
+      padding-left: 16px;
+    }
+
+    h3 {
+      color: #FFA500;
+      font-size: 18px;
+      font-weight: 700;
+      margin: 30px 0 15px 0;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    p {
+      margin-bottom: 16px;
+      color: #c0c0c0;
+      font-size: 15px;
+    }
+
+    ul, ol {
+      margin-left: 30px;
+      margin-bottom: 20px;
+    }
+
+    li {
+      margin-bottom: 10px;
+      color: #c0c0c0;
+    }
+
+    .section {
+      margin-bottom: 50px;
+      border-left: 2px solid #333;
+      padding-left: 30px;
+    }
+
+    .mission {
+      background: rgba(212, 175, 55, 0.05);
+      border: 1px solid #D4AF37;
+      padding: 30px;
+      margin: 30px 0;
+      border-radius: 4px;
+    }
+
+    .mission p {
+      font-size: 18px;
+      line-height: 1.8;
+      color: #D4AF37;
+      font-weight: 500;
+    }
+
+    .product-box {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid #444;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 4px;
+    }
+
+    .status {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 3px;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 10px;
+    }
+
+    .status.live {
+      background: rgba(0, 255, 0, 0.2);
+      color: #00ff00;
+      border: 1px solid #00ff00;
+    }
+
+    .status.soon {
+      background: rgba(255, 165, 0, 0.2);
+      color: #FFA500;
+      border: 1px solid #FFA500;
+    }
+
+    .content-type {
+      background: rgba(255, 255, 255, 0.03);
+      border-left: 3px solid #D4AF37;
+      padding: 15px 20px;
+      margin: 15px 0;
+    }
+
+    .content-type h4 {
+      color: #D4AF37;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 8px;
+    }
+
+    .content-type p {
+      font-size: 14px;
+      margin: 0;
+    }
+
+    a {
+      color: #D4AF37;
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-bottom 0.2s;
+    }
+
+    a:hover {
+      border-bottom: 1px solid #D4AF37;
+    }
+
+    .principle {
+      color: #FFA500;
+      font-weight: 700;
+    }
+
+    .back-link {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background: rgba(212, 175, 55, 0.1);
+      border: 1px solid #D4AF37;
+      padding: 10px 20px;
+      border-radius: 4px;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding: 20px 15px;
+      }
+
+      h1 {
+        font-size: 32px;
+      }
+
+      h2 {
+        font-size: 20px;
+      }
+
+      .section {
+        padding-left: 15px;
+      }
+
+      .back-link {
+        position: static;
+        display: block;
+        margin-bottom: 30px;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="/" class="back-link">← Back to Home</a>
+
+  <div class="container">
+    <div class="header">
+      <h1>GOLD</h1>
+      <div class="tagline">Strategy Document</div>
+    </div>
+
+    <!-- Mission -->
+    <div class="mission">
+      <p><span class="principle">Trade reality. Settle crypto.</span></p>
+      <p style="font-size: 16px; color: #c0c0c0; margin-top: 15px;">
+        GOLD is a portfolio of trading products built on crypto infrastructure. Some experimental. Some research. Some coherent. We build, test, see what lands.
+      </p>
+    </div>
+
+    <!-- Products -->
+    <div class="section">
+      <h2>Products</h2>
+
+      <div class="product-box">
+        <span class="status live">Live</span>
+        <h3>War Markets</h3>
+        <p><span class="principle">Trade narratives. Not tickers.</span></p>
+        <p>
+          Geopolitical stress scenarios as tradable baskets. Taiwan invasion. Oil shock. AI collapse.
+          Execution via Pear Protocol. Settlement on Hyperliquid.
+        </p>
+        <p style="font-size: 13px; color: #888; margin-top: 10px;">
+          Project type: Product (revenue-generating). Won Hyperliquid London hackathon.
+        </p>
+      </div>
+
+      <div class="product-box">
+        <span class="status soon">Coming Soon</span>
+        <h3>GOLD Commodities</h3>
+        <p><span class="principle">Physical assets. Crypto settlement.</span></p>
+        <p>
+          Gold. Oil. Wheat. Copper. Cross-venue execution across Hyperliquid, Monark, Monad.
+          No brokers. No minimums.
+        </p>
+        <p style="font-size: 13px; color: #888; margin-top: 10px;">
+          Project type: Product (cross-chain infrastructure play). Grant target: Monad, Hyperliquid ecosystem funds.
+        </p>
+      </div>
+
+      <div class="product-box">
+        <span class="status soon">Coming Soon</span>
+        <h3>AI Agent Trading</h3>
+        <p><span class="principle">Autonomous execution. Human oversight.</span></p>
+        <p>
+          AI agents that monitor narratives, construct baskets, execute trades. Research project exploring agentic trading systems.
+        </p>
+        <p style="font-size: 13px; color: #888; margin-top: 10px;">
+          Project type: Research (experimental). Grant target: AI safety funds, crypto research programs.
+        </p>
+      </div>
+    </div>
+
+    <!-- Brand Architecture -->
+    <div class="section">
+      <h2>Brand Architecture</h2>
+      <p>
+        <span class="principle">GOLD is the head brand.</span> Modular sub-projects sit underneath. War Markets and Commodities are first. More experiments incoming.
+      </p>
+      <p>
+        Portfolio approach. Build fast. Test market fit. Keep what works. Kill what doesn't. Some projects will be research (AI agent trading). Some will be products (basket trading). Some will be infrastructure plays.
+      </p>
+      <p>
+        Modularity makes us fundable. Blockchain grants. Protocol partnerships. Research programs. Each sub-project can stand alone or feed into the portfolio.
+      </p>
+    </div>
+
+    <!-- Voice & Positioning -->
+    <div class="section">
+      <h2>Voice & Positioning</h2>
+      <p>
+        <span class="principle">Institutional aesthetics. Degen execution.</span>
+      </p>
+      <p>
+        White-glove wealth management language applied to permissionless trading. "GOLD Services" positioning is deliberately ironic—premium domain for open access.
+      </p>
+      <p>
+        Short sentences. Direct language. No crypto Twitter clichés. Macro literacy assumed. "Do you believe?" filters for sophisticated users.
+      </p>
+      <p>
+        We're not prediction markets. We're not TradFi with crypto rails. We turn real-world events into executable positions. That's it.
+      </p>
+    </div>
+
+    <!-- Content Strategy -->
+    <div class="section">
+      <h2>Content Strategy</h2>
+      <p>
+        Real-world events to tradable theses. Macro intelligence. Product execution. Philosophy when it matters.
+      </p>
+      <p>
+        Twitter: 2-3 posts daily. Morning macro commentary. Product insights. Geopolitical analysis. No engagement bait. No hype.
+      </p>
+      <p>
+        <span class="principle">Signal > Noise.</span> Quality over quantity. 1,000 sophisticated users > 100,000 tourists.
+      </p>
+    </div>
+
+    <!-- Launch Sequence -->
+    <div class="section">
+      <h2>Launch Sequence</h2>
+      <p>
+        Week 1-2: Announce GOLD as portfolio brand. War Markets live. Commodities soon. More experiments teased.
+      </p>
+      <p>
+        Week 3: War Markets anchor product. Demo. Press. Establish credibility.
+      </p>
+      <p>
+        Month 1-2: GOLD Commodities. AI agent research. Grant applications to Monad, Hyperliquid, AI research funds.
+      </p>
+      <p>
+        Ongoing: Ship sub-projects. Some stick. Some don't. Portfolio grows or contracts based on what works.
+      </p>
+    </div>
+
+    <!-- Automation Opportunities -->
+    <div class="section">
+      <h2>Automation</h2>
+      <p>
+        <span class="principle">/narrative-monitor</span> — News sources every 4 hours. Filter for tradability. Telegram alerts with basket recommendations.
+      </p>
+      <p>
+        <span class="principle">/macro-content</span> — Daily macro scan. Generate Twitter threads. Approval workflow. Auto-post.
+      </p>
+      <p>
+        <span class="principle">/basket-backtest</span> — Historical event validation. Performance reports. Marketing assets.
+      </p>
+      <p>
+        <span class="principle">/content-calendar</span> — Weekly planning aligned with macro events. Telegram checklists.
+      </p>
+    </div>
+
+    <!-- Principles -->
+    <div class="section">
+      <h2>Principles</h2>
+      <p>
+        Build modular. Test fast. Kill slow. Revenue where possible. Research where interesting. Grants where aligned.
+      </p>
+      <p>
+        Signal > Noise. Filter, don't broaden. Institutional aesthetics, degen execution. Macro literacy assumed. No hand-holding. Product > hype. Quality > quantity.
+      </p>
+    </div>
+
+    <!-- Footer -->
+    <div style="margin-top: 80px; padding-top: 40px; border-top: 1px solid #333; text-align: center; color: #666; font-size: 12px;">
+      <p>GOLD SERVICES</p>
+      <p style="margin-top: 10px;">Trade reality. Settle crypto.</p>
+      <p style="margin-top: 20px;">
+        <a href="/">Home</a> ·
+        <a href="https://war.market" target="_blank">War Markets</a> ·
+        <a href="https://twitter.com/goldservices" target="_blank">Twitter</a>
+      </p>
+    </div>
+  </div>
+</body>
+</html>

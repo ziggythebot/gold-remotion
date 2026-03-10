@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GOLD - Commodities Trading for Retail Crypto</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: linear-gradient(135deg, #1a1a1a 0%, #0a0a0a 100%);
+      color: #fff;
+      font-family: 'Times New Roman', Times, serif;
+      overflow-x: hidden;
+    }
+
+    .container {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      position: relative;
+    }
+
+    .video-container {
+      width: 100%;
+      max-width: 700px;
+      margin-bottom: 10px;
+      position: relative;
+      z-index: 10;
+    }
+
+    .video-container video {
+      width: 100%;
+      height: auto;
+      filter: drop-shadow(0 10px 40px rgba(212, 175, 55, 0.4));
+    }
+
+    .content {
+      max-width: 700px;
+      text-align: center;
+      position: relative;
+      z-index: 10;
+    }
+
+    h1 {
+      font-size: clamp(32px, 6vw, 72px);
+      font-weight: 700;
+      margin-bottom: 24px;
+      background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      letter-spacing: -0.02em;
+    }
+
+    .tagline {
+      font-size: clamp(18px, 3vw, 28px);
+      color: #D4AF37;
+      margin-bottom: 20px;
+      font-weight: 500;
+    }
+
+    .description {
+      font-size: clamp(15px, 2.5vw, 18px);
+      color: #aaa;
+      line-height: 1.7;
+      margin-bottom: 40px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 30px;
+      margin-top: 60px;
+      max-width: 900px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .feature {
+      text-align: left;
+      padding: 30px;
+      background: rgba(255, 255, 255, 0.03);
+      border-radius: 12px;
+      border: 1px solid rgba(212, 175, 55, 0.2);
+      transition: all 0.3s ease;
+    }
+
+    .feature:hover {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: rgba(212, 175, 55, 0.4);
+      transform: translateY(-4px);
+    }
+
+    .feature-icon {
+      font-size: 32px;
+      margin-bottom: 16px;
+    }
+
+    .feature h3 {
+      color: #D4AF37;
+      font-size: 18px;
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+
+    .feature p {
+      color: #888;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .cta-button {
+      display: inline-block;
+      background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+      color: #000;
+      padding: 16px 48px;
+      border-radius: 8px;
+      font-size: 18px;
+      font-weight: 600;
+      text-decoration: none;
+      margin-top: 20px;
+      transition: all 0.3s ease;
+      box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+    }
+
+    .cta-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 15px 40px rgba(212, 175, 55, 0.5);
+    }
+
+    .venues {
+      margin-top: 60px;
+      padding-top: 40px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .venues-title {
+      color: #666;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 24px;
+    }
+
+    .venues-list {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .venue {
+      color: #D4AF37;
+      font-size: 18px;
+      font-weight: 600;
+      opacity: 0.7;
+      transition: opacity 0.3s ease;
+    }
+
+    .venue:hover {
+      opacity: 1;
+    }
+
+    .background-glow {
+      position: absolute;
+      width: 800px;
+      height: 800px;
+      background: radial-gradient(circle, rgba(212, 175, 55, 0.15) 0%, transparent 70%);
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    @media (max-width: 768px) {
+      .features {
+        grid-template-columns: 1fr;
+      }
+
+      .venues-list {
+        gap: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="background-glow"></div>
+
+  <!-- Background audio -->
+  <audio id="bgMusic" loop style="display:none">
+    <source src="/background.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="container">
+    <div class="video-container">
+      <video autoplay loop muted playsinline>
+        <source src="/gold-bar.webm" type="video/webm">
+        <source src="/gold-bar.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="content">
+      <div style="margin-bottom: 10px;">
+        <video autoplay loop muted playsinline style="width: 100%; max-width: 350px; height: auto;">
+          <source src="/gold-text.webm" type="video/webm">
+          <source src="/gold-text.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <p style="font-size: clamp(15px, 2.2vw, 20px); color: #D4AF37; margin-bottom: 15px; font-weight: 400; letter-spacing: 0.05em;">Trade reality. Settle in crypto.</p>
+
+      <h2 style="font-size: clamp(24px, 4vw, 40px); color: #D4AF37; margin-bottom: 15px; font-weight: 400; letter-spacing: 0.05em;">Do you believe?</h2>
+
+      <a href="#" id="believeBtn" class="cta-button" style="margin-bottom: 20px;">Yes</a>
+
+      <p style="color: #666; font-size: 14px; letter-spacing: 0.1em;">Coming soon on Hyperliquid</p>
+    </div>
+  </div>
+
+  <script>
+    // Auto-play background music when "Yes" is clicked
+    const believeBtn = document.getElementById('believeBtn');
+    const bgMusic = document.getElementById('bgMusic');
+    let hasPlayed = false;
+
+    believeBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+
+      if (!hasPlayed && bgMusic) {
+        bgMusic.play().then(() => {
+          hasPlayed = true;
+          console.log('Background music started');
+        }).catch(err => {
+          console.log('Autoplay failed:', err);
+        });
+      }
+    });
+  </script>
+</body>
+</html>

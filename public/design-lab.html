@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GOLD</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0a0a0a;
+            color: #D4AF37;
+            font-family: "Times New Roman", Times, serif;
+            height: 100vh;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .page {
+            width: 100%;
+            max-width: 900px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        /* Left column */
+        h1 {
+            font-size: clamp(5rem, 10vw, 9rem);
+            font-weight: normal;
+            background: linear-gradient(135deg, #FFD700 0%, #FFA500 25%, #FFD700 50%, #FFED4E 75%, #FFD700 100%);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: none;
+            line-height: 0.85;
+            margin-bottom: 10px;
+            animation: shine 3s linear infinite;
+            filter: drop-shadow(2px 2px 0 #000) drop-shadow(0 0 20px rgba(255, 215, 0, 0.6));
+        }
+
+        @keyframes shine {
+            to {
+                background-position: 200% center;
+            }
+        }
+
+        .sub {
+            font-size: clamp(1rem, 2.2vw, 1.4rem);
+            font-style: italic;
+            color: #B8860B;
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+
+        .products {
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .products span {
+            display: inline-block;
+            font-size: clamp(0.9rem, 1.8vw, 1.2rem);
+            margin-right: 30px;
+            margin-bottom: 10px;
+        }
+
+        .products a {
+            color: inherit;
+            text-decoration: none;
+            transition: opacity 0.2s;
+        }
+
+        .products a:hover {
+            opacity: 0.7;
+        }
+
+        .live { color: #00ff00; }
+        .soon { color: #FFA500; }
+
+        .desc {
+            font-size: clamp(0.95rem, 1.8vw, 1.15rem);
+            color: #B8860B;
+            line-height: 1.5;
+            max-width: 700px;
+        }
+
+
+        .question {
+            font-size: 0.9rem;
+            color: #B8860B;
+            margin-bottom: 8px;
+            margin-top: 20px;
+            font-weight: normal;
+            font-style: italic;
+        }
+
+        .btn {
+            display: inline;
+            padding: 6px 20px;
+            background: linear-gradient(135deg, #FFD700, #D4AF37);
+            color: #000;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            text-decoration: none;
+            border: 1px solid #FFD700;
+            transition: all 0.2s;
+            border-radius: 3px;
+        }
+
+        .btn:hover {
+            background: #FFD700;
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+        }
+
+        .note {
+            margin-top: 20px;
+            font-size: 0.75rem;
+            color: #666;
+            letter-spacing: 0.15em;
+        }
+
+        @media (max-width: 1000px) {
+            .page {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <video autoplay loop muted playsinline style="width: 100%; max-width: 500px; margin-bottom: 20px;">
+            <source src="/gold-bar.webm" type="video/webm">
+            <source src="/gold-bar.mp4" type="video/mp4">
+        </video>
+
+        <h1>GOLD</h1>
+        <p class="sub">A collective building advanced agentic trading tools. Degen experiments in synthetic equities, commodities trading, and autonomous execution. Some projects will be fun; some will be dumb; some will be eminently serious.</p>
+
+        <div class="products">
+            <a href="https://www.war.market/" target="_blank"><span class="live">● WAR MARKETS (LIVE BETA)</span></a>
+            <span class="soon">● COMMODITIES (SOON)</span>
+        </div>
+
+        <p class="question">Do you believe? <a href="#" class="btn">Yes</a></p>
+    </div>
+
+    <audio id="bgMusic" loop style="display:none">
+        <source src="/background.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        const believeBtn = document.querySelector('.btn');
+        const bgMusic = document.getElementById('bgMusic');
+        let hasPlayed = false;
+
+        believeBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+
+            if (!hasPlayed && bgMusic) {
+                bgMusic.play().then(() => {
+                    hasPlayed = true;
+                }).catch(err => {
+                    console.log('Autoplay failed:', err);
+                });
+            }
+        });
+    </script>
+</body>
+</html>
